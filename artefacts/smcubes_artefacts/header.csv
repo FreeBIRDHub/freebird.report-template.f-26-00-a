@@ -1,0 +1,23 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_26.00.a_X0010,F_26.00.a,X,0010,Loans and advances with forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0020,F_26.00.a,X,0020,of which: performing,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0030,F_26.00.a,X,0030,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0040,F_26.00.a,X,0040,of which: Households,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0050,F_26.00.a,X,0050,of which: performing,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0060,F_26.00.a,X,0060,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0070,F_26.00.a,X,0070,of which: Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0080,F_26.00.a,X,0080,of which: performing,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_X0090,F_26.00.a,X,0090,of which: having been granted forbearance measures during the period,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0010,F_26.00.a,Y,0010,Number of instruments,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0020,F_26.00.a,Y,0020,"Gross carrying amount of instruments, for the following types of forbearance measures:",2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0030,F_26.00.a,Y,0030,Grace period/payment moratorium,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0040,F_26.00.a,Y,0040,Interest rate reduction,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0050,F_26.00.a,Y,0050,Extension of maturity/term,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0060,F_26.00.a,Y,0060,Rescheduled payments,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0070,F_26.00.a,Y,0070,Debt forgiveness,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0080,F_26.00.a,Y,0080,Debt asset swaps,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0090,F_26.00.a,Y,0090,Other forbearance measures,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0099,F_26.00.a,Y,0099,Gross carrying amount of instruments that were subject to forbearance measures at multiple points in time,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0100,F_26.00.a,Y,0100,Loans and advances having been forborne twice,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0110,F_26.00.a,Y,0110,Loans and advances having been forborne more than twice,2026-03-01,9999-12-31
+FREEBIRD,F_26.00.a_Y0120,F_26.00.a,Y,0120,Loans and advances to which forbearance measures were granted in addition to already existing forbearance measures,2026-03-01,9999-12-31
